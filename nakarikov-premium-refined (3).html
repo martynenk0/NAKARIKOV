@@ -1,0 +1,481 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#100e0c">
+<meta name="description" content="Накариков — мебельная мастерская в Туле. Изготовление, ремонт и сборка мебели.">
+<title>Накариков — мебель на заказ</title>
+<link rel="preconnect" href="https://images.unsplash.com">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#100e0c;--panel:#191512;--wood:#38251a;--bronze:#b58a5a;--sand:#e8ded0;--muted:#b6a99b;--line:rgba(181,138,90,.22);--serif:"Cormorant Garamond",Georgia,serif;--sans:Manrope,Arial,sans-serif;--wrap:min(1280px,calc(100% - 64px))}
+*{box-sizing:border-box}html{scroll-behavior:smooth;background:var(--bg);scroll-padding-top:90px}body{margin:0;background:var(--bg);color:var(--sand);font-family:var(--sans);line-height:1.65;overflow-x:hidden;-webkit-font-smoothing:antialiased}body.lock{overflow:hidden}a{color:inherit;text-decoration:none}button,input,textarea{font:inherit}button{color:inherit}img{display:block;width:100%;height:100%;object-fit:cover}::selection{background:var(--bronze);color:#120f0c}.wrap{width:var(--wrap);margin:auto}.eyebrow{display:flex;align-items:center;gap:12px;color:var(--bronze);font-size:10px;font-weight:700;letter-spacing:.28em;text-transform:uppercase}.eyebrow:before{content:"";width:30px;height:1px;background:var(--bronze)}.section{padding:clamp(84px,10vw,148px) 0;position:relative}.section-head{display:flex;align-items:end;justify-content:space-between;gap:40px;margin-bottom:54px}.title{font:500 clamp(44px,6.2vw,86px)/.91 var(--serif);letter-spacing:-.035em;margin:20px 0 0;max-width:780px}.title em{color:#d1ad83;font-weight:400}.lead{max-width:430px;color:var(--muted);font-size:14px;line-height:1.9}.btn{display:inline-flex;align-items:center;justify-content:center;min-height:54px;padding:0 27px;background:var(--bronze);color:#17110c;border:1px solid var(--bronze);font-size:10px;font-weight:800;letter-spacing:.16em;text-transform:uppercase;transition:background .35s,color .35s,transform .35s;cursor:pointer}.btn:hover{background:#d0aa7e;transform:translateY(-2px)}.btn.outline{background:transparent;color:var(--sand);border-color:rgba(232,222,208,.42)}.btn.outline:hover{background:var(--sand);color:#17110c}.topbar{position:fixed;z-index:30;top:0;left:0;right:0;padding:17px 0;border-bottom:1px solid transparent;transition:.35s}.topbar.scrolled{background:rgba(16,14,12,.88);backdrop-filter:blur(16px);border-color:var(--line)}.navrow{width:var(--wrap);margin:auto;display:flex;align-items:center;justify-content:space-between;gap:30px}.brand{display:flex;align-items:center;gap:12px;flex-shrink:0}.brandmark{width:36px;height:36px;border:1px solid var(--bronze);display:grid;place-items:center;font:500 25px var(--serif);color:var(--bronze)}.brandname{font:500 20px/1 var(--serif);letter-spacing:.12em;text-transform:uppercase}.brandname small{display:block;font:600 8px var(--sans);letter-spacing:.2em;color:var(--muted);margin-top:5px}.navlinks{display:flex;gap:clamp(16px,2.4vw,34px);align-items:center}.navlinks a{font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:#d4c9bd;transition:color .25s}.navlinks a:hover{color:var(--bronze)}.navright{display:flex;align-items:center;gap:20px;font-size:12px;white-space:nowrap}.navright .btn{min-height:42px;padding:0 18px;font-size:9px}.burger{display:none;width:44px;height:44px;border:1px solid var(--line);background:transparent;align-items:center;justify-content:center;flex-direction:column;gap:6px}.burger span{width:19px;height:1px;background:var(--sand);transition:.3s}.burger[aria-expanded=true] span:first-child{transform:translateY(3.5px) rotate(45deg)}.burger[aria-expanded=true] span:last-child{transform:translateY(-3.5px) rotate(-45deg)}
+.hero{min-height:790px;height:min(100svh,960px);max-height:1000px;display:flex;align-items:flex-end;position:relative;isolation:isolate;padding:150px 0 66px;overflow:hidden}.hero:before{content:"";position:absolute;inset:0;z-index:-2;background:url("https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=2400&q=88") center 52%/cover;transform:scale(1.06);animation:heroZoom 1.8s cubic-bezier(.2,.8,.2,1) both}.hero:after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(10,8,7,.9) 0%,rgba(10,8,7,.69) 34%,rgba(10,8,7,.12) 76%,rgba(10,8,7,.28) 100%),linear-gradient(0deg,rgba(10,8,7,.76),transparent 52%,rgba(10,8,7,.3))}.hero-content{width:var(--wrap);margin:auto;position:relative}.hero .eyebrow{margin-bottom:26px;animation:rise .9s .15s both}.hero h1{font:500 clamp(76px,11vw,154px)/.78 var(--serif);letter-spacing:-.055em;margin:0 0 28px;max-width:720px;animation:rise 1s .25s both}.hero h1 span{display:block;padding-left:clamp(0px,5vw,76px);color:#e6d9c9}.hero-copy{font-size:clamp(14px,1.3vw,17px);line-height:1.8;color:rgba(239,230,218,.85);max-width:390px;margin:0 0 30px;animation:rise 1s .38s both}.hero-actions{display:flex;gap:12px;flex-wrap:wrap;animation:rise 1s .48s both}.hero-bottom{display:flex;justify-content:space-between;align-items:end;margin-top:clamp(50px,9vh,100px);padding-top:22px;border-top:1px solid rgba(232,222,208,.2);max-width:790px;animation:rise 1s .58s both}.hero-note{font-size:9px;letter-spacing:.2em;text-transform:uppercase;color:#c5b6a5}.hero-address{font-size:12px;color:#d2c4b5;text-align:right}.scrollhint{position:absolute;right:0;bottom:0;display:flex;align-items:center;gap:12px;color:#c7b9a8;font-size:9px;letter-spacing:.16em;text-transform:uppercase}.scrollhint i{width:1px;height:44px;background:var(--bronze);display:block;transform-origin:top;animation:scrollline 1.8s infinite}
+.services{background:linear-gradient(180deg,#100e0c,#17120f)}.services-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.service{border:1px solid rgba(181,138,90,.17);background:#17120f;min-width:0;transition:border-color .4s,transform .4s}.service:hover{border-color:rgba(181,138,90,.55);transform:translateY(-6px)}.service-photo{height:clamp(210px,25vw,340px);overflow:hidden}.service-photo img{transition:transform 1s cubic-bezier(.2,.8,.2,1),filter .7s}.service:hover img{transform:scale(1.055);filter:brightness(1.08)}.service-body{padding:25px 25px 29px}.number{font:500 18px var(--serif);color:var(--bronze);display:block;margin-bottom:15px}.service h3{font:500 clamp(25px,2.8vw,36px)/1 var(--serif);margin:0 0 12px}.service p{font-size:13px;line-height:1.8;color:var(--muted);margin:0}
+.about{background:#191512}.about-grid{display:grid;grid-template-columns:1.08fr .92fr;gap:clamp(44px,8vw,120px);align-items:center}.about-photo{height:clamp(400px,54vw,680px);position:relative;overflow:hidden}.about-photo img{transition:transform 1.4s}.about-photo:hover img{transform:scale(1.035)}.about-photo:after{content:"";position:absolute;inset:16px;border:1px solid rgba(232,222,208,.24);pointer-events:none}.about-copy .title{font-size:clamp(43px,5.4vw,72px);margin-bottom:28px}.about-copy p{color:var(--muted);font-size:14px;line-height:2;margin:0 0 15px}.about-facts{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:38px;padding-top:28px;border-top:1px solid var(--line)}.fact strong{display:block;color:var(--bronze);font:500 25px var(--serif);margin-bottom:7px}.fact span{font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.portfolio{background:#100e0c}.gallery{display:grid;grid-template-columns:1.15fr .85fr 1fr;grid-template-rows:260px 260px;gap:14px}.gallery-item{position:relative;overflow:hidden;background:#211a15;cursor:zoom-in}.gallery-item:first-child{grid-row:span 2}.gallery-item:nth-child(4){grid-column:span 2}.gallery-item img{transition:transform 1s cubic-bezier(.2,.8,.2,1),filter .7s}.gallery-item:hover img{transform:scale(1.06);filter:brightness(1.08)}.gallery-item:after{content:"";position:absolute;inset:35% 0 0;background:linear-gradient(transparent,rgba(0,0,0,.7))}.gallery-caption{position:absolute;z-index:1;bottom:20px;left:22px;right:22px;display:flex;justify-content:space-between;align-items:end;gap:15px}.gallery-caption strong{font:500 26px/1 var(--serif)}.gallery-caption span{font-size:9px;letter-spacing:.14em;text-transform:uppercase;color:#d3c4b3}
+.advantages{background:#191512}.adv-grid{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}.adv{padding:35px 24px 38px;border-right:1px solid var(--line)}.adv:first-child{padding-left:0}.adv:last-child{border:0}.adv .number{font-size:22px}.adv h3{font:500 25px/1 var(--serif);margin:0 0 13px}.adv p{font-size:12px;color:var(--muted);line-height:1.8;margin:0}
+.process{background:#100e0c}.process-layout{display:grid;grid-template-columns:.75fr 1.25fr;gap:80px}.process-intro .title{font-size:clamp(44px,5.5vw,74px)}.steps{border-top:1px solid var(--line)}.step{display:grid;grid-template-columns:54px 1fr;gap:20px;padding:25px 0;border-bottom:1px solid var(--line)}.step .number{margin:0;font-size:20px}.step h3{font:500 27px var(--serif);margin:0 0 5px}.step p{margin:0;color:var(--muted);font-size:12px;line-height:1.8}
+.cta{min-height:490px;display:flex;align-items:center;position:relative;isolation:isolate;overflow:hidden}.cta:before{content:"";position:absolute;inset:0;z-index:-2;background:url("https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=2200&q=85") center/cover;transform:scale(1.04)}.cta:after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(12,9,7,.88),rgba(12,9,7,.55) 60%,rgba(12,9,7,.28))}.cta .title{max-width:690px;margin-bottom:24px}.cta p{max-width:450px;color:#d0c2b2;font-size:14px;margin:0 0 28px}
+.contacts{background:#17120f}.contacts-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(45px,8vw,110px)}.contact-list{margin-top:35px;border-top:1px solid var(--line)}.contact-row{padding:20px 0;border-bottom:1px solid var(--line)}.contact-row small{display:block;color:var(--bronze);font-size:9px;letter-spacing:.2em;text-transform:uppercase;margin-bottom:6px}.contact-row a,.contact-row span{font-size:16px;color:var(--sand)}.form{padding:clamp(24px,4vw,44px);border:1px solid var(--line);background:rgba(10,8,7,.28)}.form h3{font:500 34px var(--serif);margin:0 0 22px}.field{display:block;margin-bottom:22px}.field span{display:block;font-size:9px;letter-spacing:.16em;text-transform:uppercase;color:#c4b5a4;margin-bottom:8px}.field input,.field textarea{width:100%;background:transparent;border:0;border-bottom:1px solid rgba(232,222,208,.25);border-radius:0;color:var(--sand);padding:12px 0;outline:none;font-size:14px}.field textarea{min-height:80px;resize:vertical}.field input:focus,.field textarea:focus{border-color:var(--bronze)}.form-note{font-size:10px;line-height:1.7;color:#887e73;margin-top:14px}.form-status{font-size:12px;color:var(--bronze);min-height:20px;margin-top:10px}
+footer{padding:28px 0;background:#0b0908;border-top:1px solid var(--line)}.footer-row{display:flex;justify-content:space-between;align-items:center;gap:20px}.footer-copy{font-size:10px;color:#8f8478}.footer-phone{font-size:13px}
+.reveal{opacity:0;transform:translateY(28px);transition:opacity .9s,transform .9s cubic-bezier(.2,.8,.2,1)}.reveal.visible{opacity:1;transform:none}.lightbox{position:fixed;inset:0;z-index:80;background:rgba(0,0,0,.93);display:none;align-items:center;justify-content:center;padding:22px}.lightbox.open{display:flex}.lightbox img{max-width:min(1100px,100%);max-height:88vh;object-fit:contain}.lightbox button{position:absolute;right:20px;top:18px;width:46px;height:46px;border:1px solid var(--line);background:#17120f;font-size:25px}
+.mobile-cta{display:none}
+@keyframes rise{from{opacity:0;transform:translateY(30px)}to{opacity:1;transform:none}}@keyframes heroZoom{from{transform:scale(1.16);filter:brightness(.7)}to{transform:scale(1.06);filter:brightness(1)}}@keyframes scrollline{0%,100%{transform:scaleY(.45);opacity:.5}50%{transform:scaleY(1);opacity:1}}
+@media(min-width:1500px){.hero{min-height:900px}}
+@media(max-width:1000px){:root{--wrap:min(100% - 48px,900px)}.navlinks{gap:14px}.navlinks a{font-size:9px}.navright .phone{display:none}.services-grid{gap:12px}.service-body{padding:20px}.gallery{grid-template-rows:220px 220px}.adv{padding:28px 16px}.process-layout{gap:45px}}
+@media(max-width:760px){:root{--wrap:calc(100% - 40px)}html{scroll-padding-top:72px}.topbar{padding:12px 0}.brandmark{width:33px;height:33px}.brandname{font-size:18px}.navright{display:none}.burger{display:flex}.navlinks{position:fixed;inset:0;background:rgba(13,10,8,.98);backdrop-filter:blur(18px);display:flex;flex-direction:column;align-items:flex-start;justify-content:center;padding:90px 12vw;gap:25px;transform:translateY(-12px);opacity:0;visibility:hidden;transition:.35s;z-index:-1}.navlinks.open{transform:none;opacity:1;visibility:visible}.navlinks a{font:500 34px var(--serif);letter-spacing:0;text-transform:none}.hero{height:auto;min-height:760px;min-height:100svh;max-height:none;padding:150px 0 34px;align-items:flex-end}.hero:before{background-position:58% center}.hero:after{background:linear-gradient(90deg,rgba(10,8,7,.76),rgba(10,8,7,.25)),linear-gradient(0deg,rgba(10,8,7,.9),rgba(10,8,7,.04) 72%,rgba(10,8,7,.35))}.hero h1{font-size:clamp(68px,17vw,112px);margin-bottom:22px}.hero h1 span{padding-left:12px}.hero-copy{font-size:14px;max-width:310px;margin-bottom:24px}.hero-actions{display:grid;grid-template-columns:1fr 1fr;gap:9px}.hero-actions .btn{padding:0 10px;min-height:50px;font-size:9px;letter-spacing:.1em}.hero-bottom{margin-top:54px;padding-top:16px;gap:12px}.hero-note{font-size:8px;line-height:1.6}.hero-address{font-size:10px;max-width:155px}.scrollhint{display:none}.section{padding:82px 0}.section-head{display:block;margin-bottom:34px}.title{font-size:clamp(44px,12vw,65px);margin-top:16px}.lead{margin-top:20px;font-size:13px}.services-grid{grid-template-columns:1fr;gap:14px}.service{display:grid;grid-template-columns:42% 1fr;min-height:174px}.service-photo{height:100%;min-height:174px}.service-body{padding:18px 15px;display:flex;flex-direction:column;justify-content:center}.number{font-size:15px;margin-bottom:8px}.service h3{font-size:25px;margin-bottom:8px}.service p{font-size:11px;line-height:1.65}.about-grid{grid-template-columns:1fr;gap:35px}.about-photo{height:clamp(280px,78vw,440px);order:2}.about-copy{order:1}.about-copy .title{font-size:clamp(44px,12vw,64px)}.about-copy p{font-size:13px}.about-facts{margin-top:25px;padding-top:22px}.fact strong{font-size:22px}.fact span{font-size:9px}.gallery{grid-template-columns:1fr 1fr;grid-template-rows:220px 180px 200px;gap:9px}.gallery-item:first-child{grid-row:auto;grid-column:span 2}.gallery-item:nth-child(4){grid-column:span 2}.gallery-caption{left:13px;right:13px;bottom:13px}.gallery-caption strong{font-size:21px}.gallery-caption span{font-size:8px}.adv-grid{grid-template-columns:1fr 1fr}.adv{padding:22px 14px;border-bottom:1px solid var(--line)}.adv:nth-child(2){border-right:0}.adv:nth-child(3){padding-left:0}.adv:nth-child(4){border-right:0}.adv h3{font-size:22px}.adv p{font-size:11px}.process-layout{grid-template-columns:1fr;gap:34px}.process-intro .title{font-size:clamp(45px,12vw,64px)}.step{grid-template-columns:38px 1fr;gap:12px;padding:21px 0}.step h3{font-size:24px}.step p{font-size:11px}.cta{min-height:500px}.cta:before{background-position:58% center}.cta .title{font-size:clamp(47px,12vw,68px)}.cta p{font-size:13px}.contacts-grid{grid-template-columns:1fr;gap:36px}.contacts .title{font-size:clamp(45px,12vw,64px)}.form{padding:23px 18px}.form h3{font-size:29px}.footer-row{align-items:flex-start;flex-direction:column}.mobile-cta{position:fixed;z-index:25;bottom:0;left:0;right:0;padding:10px 16px calc(10px + env(safe-area-inset-bottom));background:rgba(13,10,8,.94);border-top:1px solid var(--line);backdrop-filter:blur(16px);display:flex;gap:10px}.mobile-cta a{flex:1;min-height:46px}.mobile-cta .btn{font-size:9px;padding:0 12px}.mobile-cta .outline{flex:0 0 54px;font-size:0}.mobile-cta .outline:after{content:"☎";font-size:17px}.lightbox{padding:12px}}
+@media(max-width:380px){:root{--wrap:calc(100% - 32px)}.brandname{font-size:16px}.hero h1{font-size:64px}.hero-actions{grid-template-columns:1fr}.hero-actions .btn{width:100%}.service{grid-template-columns:39% 1fr}.service h3{font-size:22px}.gallery{grid-template-rows:190px 160px 180px}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}.reveal{opacity:1;transform:none}}
+
+/* =========================================================
+   PREMIUM REFINEMENT — warm minimalism / quiet luxury
+   ========================================================= */
+:root{
+  --shadow-soft:0 18px 48px rgba(0,0,0,.24);
+  --ease-premium:cubic-bezier(.22,.72,.24,1);
+  --bronze-soft:rgba(181,138,90,.34);
+}
+html{scroll-behavior:smooth}
+body{background:var(--bg)}
+.title,.hero h1,.service h3,.gallery-caption strong,.adv h3,.step h3,.form h3{
+  font-optical-sizing:auto;
+  font-kerning:normal;
+  font-feature-settings:"kern" 1,"liga" 1,"clig" 1;
+  text-rendering:optimizeLegibility;
+}
+.section{padding-top:clamp(88px,9.5vw,144px);padding-bottom:clamp(88px,9.5vw,144px)}
+.section:not(.hero):after{
+  content:"";position:absolute;left:50%;bottom:0;width:min(1280px,calc(100% - 64px));
+  height:1px;transform:translateX(-50%);background:linear-gradient(90deg,transparent,rgba(181,138,90,.16),transparent);
+  pointer-events:none
+}
+.section-head{margin-bottom:56px}
+.eyebrow{gap:14px}
+.eyebrow:before{width:24px}
+.eyebrow:after{content:"";width:5px;height:5px;border-radius:50%;background:var(--bronze);opacity:.8}
+.title{letter-spacing:-.045em;line-height:.94}
+.btn{
+  position:relative;overflow:hidden;border-color:rgba(224,190,150,.72);
+  background:linear-gradient(135deg,#c39a6a 0%,#a97d4f 100%);
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.2);
+  transition:background .32s var(--ease-premium),color .32s var(--ease-premium),
+    transform .32s var(--ease-premium),border-color .32s var(--ease-premium),box-shadow .32s var(--ease-premium)
+}
+.btn:hover{background:linear-gradient(135deg,#d2ad81,#b58a5a);box-shadow:inset 0 1px 0 rgba(255,255,255,.28),0 8px 24px rgba(0,0,0,.18)}
+.btn.outline{border-color:rgba(232,222,208,.38);box-shadow:inset 0 0 0 1px rgba(255,255,255,.025)}
+.btn.outline:hover{border-color:var(--sand);background:rgba(232,222,208,.95);color:#17110c}
+a,button{-webkit-tap-highlight-color:transparent}
+.topbar.scrolled{background:rgba(16,14,12,.9);box-shadow:0 8px 30px rgba(0,0,0,.12)}
+/* Hero: cinematic image treatment, inset mat and staggered type */
+.hero{isolation:isolate}
+.hero:before{
+  transform:scale(1.08);animation:heroZoom 9s ease-in-out both;
+  will-change:transform
+}
+.hero:after{
+  background:
+    radial-gradient(ellipse at 68% 42%,transparent 12%,rgba(8,6,5,.2) 100%),
+    linear-gradient(90deg,rgba(8,6,5,.94) 0%,rgba(8,6,5,.76) 33%,rgba(8,6,5,.22) 73%,rgba(8,6,5,.38) 100%),
+    linear-gradient(0deg,rgba(8,6,5,.82),transparent 56%,rgba(8,6,5,.34))
+}
+.hero-content:before{
+  content:"";position:absolute;inset:26px 0 18px;border:1px solid rgba(232,222,208,.19);
+  pointer-events:none;opacity:.72
+}
+.hero h1{animation:none}
+.hero-line{display:block;animation:heroLineIn 1.05s var(--ease-premium) both}
+.hero-line-first{animation-delay:.22s}
+.hero-line-second{padding-left:clamp(0px,5vw,76px)!important;color:#e6d9c9;animation-delay:.42s}
+.hero .eyebrow{animation:rise .9s .08s both}
+.hero-copy{animation:rise .9s .62s both}
+.hero-actions{animation:rise .9s .76s both}
+.hero-bottom{animation:rise .9s .9s both}
+/* Services: tactile cards and photographic numbering */
+.services{background:linear-gradient(180deg,#100e0c 0%,#17120f 52%,#191512 100%)}
+.service{
+  position:relative;border:1px solid rgba(181,138,90,.2);
+  box-shadow:inset 0 0 0 1px rgba(232,222,208,.025);
+  transition:transform .38s var(--ease-premium),border-color .38s var(--ease-premium),box-shadow .38s var(--ease-premium)
+}
+.service:after{content:"";position:absolute;inset:1px;border:1px solid rgba(232,222,208,.055);pointer-events:none}
+.service:hover{border-color:rgba(181,138,90,.62);box-shadow:var(--shadow-soft),inset 0 0 0 1px rgba(232,222,208,.04)}
+.service-photo{position:relative}
+.service-photo:after{
+  content:"";position:absolute;inset:0;
+  background:linear-gradient(0deg,rgba(12,9,7,.54),transparent 72%);
+  pointer-events:none
+}
+.service-photo:before{
+  position:absolute;z-index:1;right:18px;bottom:2px;
+  color:rgba(232,222,208,.5);font:500 clamp(54px,7vw,92px)/1 var(--serif);
+  letter-spacing:-.06em;pointer-events:none
+}
+.service:nth-child(1) .service-photo:before{content:"01"}
+.service:nth-child(2) .service-photo:before{content:"02"}
+.service:nth-child(3) .service-photo:before{content:"03"}
+.service-photo img{transition:transform 1.1s var(--ease-premium),filter .65s var(--ease-premium)}
+.service:hover .service-photo img{transform:scale(1.055);filter:brightness(1.04) saturate(.92)}
+.service-body{padding:28px 26px 32px}
+.service .number{font-size:0;margin:0;height:0}
+/* About: framed image and fine architectural divider */
+.about{background:#191512}
+.about-grid{position:relative;gap:clamp(52px,8vw,124px)}
+.about-grid:after{
+  content:"";position:absolute;left:calc(54% - 1px);top:9%;bottom:9%;width:1px;
+  background:rgba(181,138,90,.3);pointer-events:none
+}
+.about-photo{overflow:visible;padding:12px;border:1px solid rgba(181,138,90,.28)}
+.about-photo:before{
+  content:"";position:absolute;inset:5px;border:1px solid rgba(232,222,208,.13);
+  z-index:2;pointer-events:none
+}
+.about-photo:after{inset:24px;border-color:rgba(232,222,208,.25)}
+.about-photo img{position:relative;z-index:0}
+/* Portfolio: one lead image, three supporting frames */
+.portfolio{background:#100e0c}
+.gallery{
+  grid-template-columns:1.2fr .82fr .92fr;
+  grid-template-rows:250px 250px;
+  gap:16px
+}
+.gallery-item{border:1px solid rgba(181,138,90,.14)}
+.gallery-item:first-child{grid-column:1;grid-row:1 / span 2}
+.gallery-item:nth-child(2){grid-column:2;grid-row:1}
+.gallery-item:nth-child(3){grid-column:3;grid-row:1}
+.gallery-item:nth-child(4){grid-column:2 / span 2;grid-row:2}
+.gallery-item img{
+  filter:grayscale(16%) saturate(.82);
+  transition:transform 1s var(--ease-premium),filter .55s var(--ease-premium)
+}
+.gallery-item:hover img{transform:scale(1.055);filter:grayscale(0) saturate(1.04) brightness(1.04)}
+.gallery-item:after{background:linear-gradient(0deg,rgba(0,0,0,.76),transparent 65%)}
+.gallery-caption{bottom:22px;left:24px;right:24px}
+.gallery-caption strong{font-size:clamp(24px,2.4vw,32px);letter-spacing:-.025em}
+.gallery-caption span{font-size:8px;letter-spacing:.2em;color:#d9c7b2}
+/* Advantages: architectural rhythm and hover hairline */
+.adv-grid{border-color:rgba(181,138,90,.24)}
+.adv{position:relative;transition:background .32s var(--ease-premium)}
+.adv:before{
+  content:"";position:absolute;top:-1px;left:0;right:0;height:1px;
+  background:var(--bronze);transform:scaleX(0);transform-origin:left;
+  transition:transform .36s var(--ease-premium)
+}
+.adv:hover:before{transform:scaleX(1)}
+.adv .number{display:inline-block;transition:transform .35s var(--ease-premium),color .35s}
+.adv:hover .number{transform:translateX(4px) rotate(-4deg);color:#d2ad81}
+.adv:last-child{border-right:0}
+/* Process: vertical timeline and outlined step markers */
+.steps{position:relative;border-top:0;padding-left:4px}
+.steps:before{
+  content:"";position:absolute;left:22px;top:24px;bottom:24px;width:1px;
+  background:linear-gradient(180deg,rgba(181,138,90,.55),rgba(181,138,90,.12))
+}
+.step{position:relative;grid-template-columns:48px 1fr;gap:24px;padding:24px 0;border-bottom:1px solid rgba(181,138,90,.16)}
+.step .number{
+  position:relative;z-index:1;width:38px;height:38px;margin:0;border:1px solid rgba(181,138,90,.65);
+  border-radius:50%;display:grid;place-items:center;background:#100e0c;
+  font-size:14px;line-height:1;transition:background .3s,color .3s,transform .3s
+}
+.step:hover .number{background:var(--bronze);color:#100e0c;transform:scale(1.06)}
+/* CTA: deeper atmosphere and a restrained periodic invitation */
+.cta{min-height:530px}
+.cta:before{transform:scale(1.06)}
+.cta:after{
+  background:linear-gradient(90deg,rgba(8,6,5,.94) 0%,rgba(12,8,6,.76) 52%,rgba(12,8,6,.36) 100%),
+  linear-gradient(0deg,rgba(8,6,5,.42),transparent 70%)
+}
+.cta .eyebrow:after{display:none}
+.cta .eyebrow:before{width:48px}
+.cta .title{font-size:clamp(54px,7vw,94px);max-width:760px;margin:24px 0 28px}
+.cta .btn{animation:ctaPulse 4s ease-in-out infinite}
+/* Contact form: subtle grain-like texture and refined input underline */
+.contacts{background:linear-gradient(135deg,#17120f,#1b1511 55%,#15110e)}
+.form{
+  position:relative;overflow:hidden;
+  background:linear-gradient(145deg,rgba(35,26,20,.78),rgba(12,9,7,.48));
+  box-shadow:0 24px 70px rgba(0,0,0,.14),inset 0 1px 0 rgba(232,222,208,.035)
+}
+.form:before{
+  content:"";position:absolute;inset:0;pointer-events:none;opacity:.18;
+  background-image:repeating-linear-gradient(0deg,rgba(232,222,208,.025) 0,rgba(232,222,208,.025) 1px,transparent 1px,transparent 3px),
+  repeating-linear-gradient(90deg,rgba(181,138,90,.018) 0,rgba(181,138,90,.018) 1px,transparent 1px,transparent 4px)
+}
+.form>*{position:relative}
+.field input,.field textarea{
+  border-bottom:1px solid rgba(232,222,208,.22);
+  transition:border-color .32s var(--ease-premium),box-shadow .32s var(--ease-premium)
+}
+.field input:focus,.field textarea:focus{
+  border-color:var(--bronze);box-shadow:0 1px 0 rgba(181,138,90,.42)
+}
+.field:focus-within span{color:#d2ad81}
+.submit-btn{width:auto;gap:11px}
+.whatsapp-icon{width:16px;height:16px;fill:currentColor;flex:0 0 auto}
+.form-note{max-width:390px}
+/* Fixed mobile action bar */
+.mobile-cta{
+  box-shadow:0 -12px 32px rgba(0,0,0,.22);
+  background:rgba(13,10,8,.88);
+  -webkit-backdrop-filter:blur(20px);
+  backdrop-filter:blur(20px)
+}
+.reveal{transition:opacity .8s var(--ease-premium),transform .8s var(--ease-premium)}
+@keyframes heroLineIn{from{opacity:0;transform:translate3d(0,28px,0);filter:blur(4px)}to{opacity:1;transform:none;filter:blur(0)}}
+@keyframes ctaPulse{0%,86%,100%{box-shadow:inset 0 1px 0 rgba(255,255,255,.2),0 0 0 0 rgba(181,138,90,0)}91%{box-shadow:inset 0 1px 0 rgba(255,255,255,.2),0 0 0 7px rgba(181,138,90,.09)}}
+@keyframes heroZoom{from{transform:scale(1.12);filter:brightness(.72)}to{transform:scale(1.035);filter:brightness(1)}}
+/* Responsive refinements */
+@media(max-width:1000px){
+  .about-grid:after{left:54%}
+  .gallery{grid-template-rows:220px 220px}
+}
+@media(max-width:760px){
+  .section{padding:88px 0}
+  .section-head{margin-bottom:36px}
+  .hero:after{
+    background:radial-gradient(ellipse at 65% 35%,transparent 8%,rgba(8,6,5,.22) 100%),
+    linear-gradient(90deg,rgba(8,6,5,.86),rgba(8,6,5,.3)),
+    linear-gradient(0deg,rgba(8,6,5,.92),rgba(8,6,5,.08) 72%,rgba(8,6,5,.4))
+  }
+  .hero-content:before{inset:18px 0 10px}
+  .hero-line-second{padding-left:12px!important}
+  .service{border-radius:5px;overflow:hidden;grid-template-columns:42% 1fr;min-height:188px}
+  .service-photo{min-height:188px}
+  .service-body{padding:20px 17px}
+  .service-photo:before{font-size:52px;right:10px;bottom:2px}
+  .service .number{display:none}
+  .about-grid{gap:36px}
+  .about-grid:after{display:none}
+  .about-photo{padding:9px}
+  .about-photo:before{inset:4px}
+  .about-photo:after{inset:19px}
+  .gallery{grid-template-columns:1fr 1fr;grid-template-rows:220px 180px 200px;gap:10px}
+  .gallery-item:first-child{grid-column:1 / span 2;grid-row:1}
+  .gallery-item:nth-child(2){grid-column:1;grid-row:2}
+  .gallery-item:nth-child(3){grid-column:2;grid-row:2}
+  .gallery-item:nth-child(4){grid-column:1 / span 2;grid-row:3}
+  .gallery-item img{filter:none}
+  .adv{padding:24px 14px}
+  .steps{padding-left:0}
+  .steps:before{left:19px;top:22px;bottom:22px}
+  .step{grid-template-columns:40px 1fr;gap:15px;padding:22px 0}
+  .step .number{width:34px;height:34px;font-size:12px}
+  .cta{min-height:520px}
+  .cta .title{font-size:clamp(54px,13vw,74px)}
+  .submit-btn{width:100%;min-height:54px}
+  .mobile-cta{padding-bottom:calc(10px + env(safe-area-inset-bottom))}
+  .footer-row{padding-bottom:62px}
+}
+@media(max-width:380px){
+  .section{padding:80px 0}
+  .service{grid-template-columns:39% 1fr;min-height:184px}
+  .service-photo{min-height:184px}
+  .service-body{padding:18px 14px}
+  .gallery{grid-template-rows:190px 160px 180px}
+}
+@media(prefers-reduced-motion:reduce){
+  .hero:before,.hero-line,.cta .btn{animation:none!important}
+  .hero-line{opacity:1;filter:none;transform:none}
+  .gallery-item img,.service-photo img,.adv .number,.step .number{transition:none!important}
+}
+
+
+/* CTA readability fix: stronger local contrast behind the headline */
+.cta:after{
+  background:
+    linear-gradient(90deg,rgba(7,5,4,.97) 0%,rgba(9,6,5,.88) 48%,rgba(9,6,5,.62) 100%),
+    linear-gradient(0deg,rgba(7,5,4,.72) 0%,rgba(7,5,4,.18) 68%,rgba(7,5,4,.48) 100%);
+}
+.cta .wrap{position:relative;z-index:1}
+.cta .eyebrow{color:#d7ad7b;text-shadow:0 2px 12px rgba(0,0,0,.8)}
+.cta .title{
+  color:#f3e9dc;
+  text-shadow:0 3px 22px rgba(0,0,0,.78),0 1px 3px rgba(0,0,0,.9);
+}
+.cta .title em{
+  color:#e4bd91;
+  text-shadow:0 3px 22px rgba(0,0,0,.9),0 1px 3px rgba(0,0,0,.95);
+}
+.cta p{
+  color:#eee2d4;
+  text-shadow:0 2px 12px rgba(0,0,0,.9);
+}
+
+
+
+/* Unified typography and contrast: match the warm ivory CTA treatment site-wide */
+:root{
+  --sand:#f3e9dc;
+  --muted:#d4c6b7;
+}
+body{color:#f3e9dc}
+.eyebrow{
+  color:#d7ad7b;
+  text-shadow:0 2px 12px rgba(0,0,0,.55);
+}
+.title{
+  color:#f3e9dc;
+  text-shadow:0 3px 22px rgba(0,0,0,.42),0 1px 3px rgba(0,0,0,.5);
+}
+.title em{
+  color:#e4bd91;
+  text-shadow:0 3px 18px rgba(0,0,0,.55);
+}
+.lead,
+.service p,
+.about-copy p,
+.fact span,
+.adv p,
+.step p,
+.form-note{
+  color:#e0d4c7;
+}
+.service h3,
+.adv h3,
+.step h3,
+.gallery-caption strong{
+  color:#f3e9dc;
+  text-shadow:0 2px 12px rgba(0,0,0,.45);
+}
+.number,
+.fact strong{color:#d7ad7b}
+.navlinks a,
+.navright,
+.hero-note,
+.hero-address,
+.scrollhint,
+.gallery-caption span{
+  color:#e4d8ca;
+  text-shadow:0 1px 8px rgba(0,0,0,.45);
+}
+.about,.advantages,.services,.process,.portfolio,.contacts{
+  color:#f3e9dc;
+}
+.field label,
+.field span{color:#e0d4c7}
+.field input,.field textarea{color:#f3e9dc}
+.field input::placeholder,.field textarea::placeholder{color:#bcae9f}
+.footer,.footer a{color:#d9cbbd}
+@media(max-width:760px){
+  .title{text-shadow:0 2px 16px rgba(0,0,0,.48)}
+  .lead,.service p,.about-copy p,.adv p,.step p{color:#e0d4c7}
+}
+
+
+
+/* CTA background: darken the entire photo for consistently readable text */
+.cta:after{
+  background:
+    linear-gradient(rgba(5,4,3,.70),rgba(5,4,3,.70)),
+    linear-gradient(90deg,rgba(5,4,3,.42) 0%,rgba(5,4,3,.24) 58%,rgba(5,4,3,.12) 100%);
+}
+
+</style>
+</head>
+<body>
+<header class="topbar" id="topbar">
+  <div class="navrow">
+    <a class="brand" href="#top" aria-label="Накариков — на главную"><span class="brandmark">Н</span><span class="brandname">Накариков<small>МЕБЕЛЬНАЯ МАСТЕРСКАЯ</small></span></a>
+    <nav class="navlinks" id="navlinks" aria-label="Главная навигация">
+      <a href="#services">Услуги</a><a href="#portfolio">Наши работы</a><a href="#about">О мастерской</a><a href="#process">Этапы</a><a href="#contacts">Контакты</a>
+    </nav>
+    <div class="navright"><a class="phone" href="tel:+79997966529">+7 999 796-65-29</a><a class="btn outline" href="#contacts">Оставить заявку</a></div>
+    <button class="burger" id="burger" aria-label="Открыть меню" aria-expanded="false"><span></span><span></span></button>
+  </div>
+</header>
+<main id="top">
+<section class="hero">
+  <div class="hero-content">
+    <div class="eyebrow">Изготовление · Ремонт · Сборка</div>
+    <h1><span class="hero-line hero-line-first">Мебель</span><span class="hero-line hero-line-second">на заказ</span></h1>
+    <p class="hero-copy">Создаём, восстанавливаем и собираем мебель, в которой характер натурального дерева, точность исполнения и спокойная эстетика работают на ваш интерьер</p>
+    <div class="hero-actions"><a class="btn" href="#contacts">Обсудить проект</a><a class="btn outline" href="#portfolio">Смотреть работы</a></div>
+    <div class="hero-bottom"><div class="hero-note">Индивидуальные решения<br>для вашего пространства</div><div class="hero-address">Тула · Академика Павлова, 40</div></div>
+    <div class="scrollhint"><i></i>Листайте вниз</div>
+  </div>
+</section>
+<section class="section services" id="services">
+  <div class="wrap">
+    <div class="section-head reveal"><div><div class="eyebrow">Наши услуги</div><h2 class="title">Полный цикл <em>работ</em></h2></div><p class="lead">От изготовления новой мебели до бережного восстановления и аккуратной сборки. Каждая задача требует своего ритма и внимания к деталям.</p></div>
+    <div class="services-grid">
+      <article class="service reveal"><div class="service-photo"><img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1000&q=82" alt="Современная кухня из натурального дерева" loading="lazy"></div><div class="service-body"><span class="number">01</span><h3>Изготовление мебели</h3><p>Мебель на заказ под пространство, задачи и ваш вкус к материалам.</p></div></article>
+      <article class="service reveal"><div class="service-photo"><img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1000&q=82" alt="Детали и фактуры мебели в интерьере" loading="lazy"></div><div class="service-body"><span class="number">02</span><h3>Ремонт мебели</h3><p>Восстановление функциональности и внешнего вида мебели.</p></div></article>
+      <article class="service reveal"><div class="service-photo"><img src="https://images.unsplash.com/photo-1600607687644-c7171b42498f?auto=format&fit=crop&w=1000&q=82" alt="Встроенная мебель и гардеробная" loading="lazy"></div><div class="service-body"><span class="number">03</span><h3>Профессиональная сборка</h3><p>Аккуратная сборка, точная подгонка и внимание к механизмам.</p></div></article>
+    </div>
+  </div>
+</section>
+<section class="section about" id="about">
+  <div class="wrap about-grid">
+    <div class="about-photo reveal"><img src="https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=1400&q=85" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=1400&q=85'" alt="Тёплый интерьер с натуральными материалами" loading="lazy"></div>
+    <div class="about-copy reveal"><div class="eyebrow">О мастерской</div><h2 class="title">Мастерская, где мебель <em>собирает характер</em></h2><p>«Накариков» — мебельная мастерская, для которой мебель начинается не с шаблона, а с понимания пространства и человека.</p><p>Мы внимательно относимся к пропорциям, фактуре дерева, оттенку фурнитуры и ощущениям, которые предмет оставляет в интерьере. В работе ценим спокойный диалог, понятные решения и качество исполнения.</p><div class="about-facts"><div class="fact"><strong>Материалы</strong><span>Фактура и надёжность</span></div><div class="fact"><strong>Исполнение</strong><span>Точность в деталях</span></div></div></div>
+  </div>
+</section>
+<section class="section portfolio" id="portfolio">
+  <div class="wrap">
+    <div class="section-head reveal"><div><div class="eyebrow">Наши работы</div><h2 class="title">Интерьеры, в которых дерево <em>звучит глубже</em></h2></div><p class="lead">Визуальные примеры направления и эстетики мебели. Фотографии представлены как референсы, а не как подтверждённые проекты мастерской.</p></div>
+    <div class="gallery">
+      <button class="gallery-item reveal" data-full="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=2000&q=90" aria-label="Увеличить фотографию кухни"><img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1200&q=85" alt="Кухонное пространство с натуральным деревом" loading="lazy"><span class="gallery-caption"><strong>Кухонное пространство</strong><span>Дерево / камень</span></span></button>
+      <button class="gallery-item reveal" data-full="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=2000&q=90" aria-label="Увеличить фотографию гостиной"><img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1000&q=85" alt="Гостиная с современной мебелью" loading="lazy"><span class="gallery-caption"><strong>Гостиная</strong><span>Тёплая фактура</span></span></button>
+      <button class="gallery-item reveal" data-full="https://images.unsplash.com/photo-1600607687644-c7171b42498f?auto=format&fit=crop&w=2000&q=90" aria-label="Увеличить фотографию гардеробной"><img src="https://images.unsplash.com/photo-1600607687644-c7171b42498f?auto=format&fit=crop&w=1000&q=85" alt="Гардеробная со встроенной мебелью" loading="lazy"><span class="gallery-caption"><strong>Гардеробная</strong><span>Встроенные решения</span></span></button>
+      <button class="gallery-item reveal" data-full="https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=2000&q=90" aria-label="Увеличить фотографию интерьера"><img src="https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=1400&q=85" alt="Интерьер с мебелью из натуральных материалов" loading="lazy"><span class="gallery-caption"><strong>Цельный интерьер</strong><span>Материал / свет</span></span></button>
+    </div>
+  </div>
+</section>
+<section class="section advantages">
+  <div class="wrap">
+    <div class="section-head reveal"><div><div class="eyebrow">Преимущества</div><h2 class="title">Основа доверия — <em>в деталях</em></h2></div><p class="lead">Премиальность — не эффектный жест, а внимание к каждому решению: от выбора материала до последнего движения при сборке.</p></div>
+    <div class="adv-grid">
+      <article class="adv reveal"><span class="number">01</span><h3>Качество материалов</h3><p>Материалы, которые красиво выглядят и рассчитаны на повседневное использование.</p></article>
+      <article class="adv reveal"><span class="number">02</span><h3>Индивидуальный подход</h3><p>Решения под конкретное пространство, задачи и ритм жизни.</p></article>
+      <article class="adv reveal"><span class="number">03</span><h3>Внимание к деталям</h3><p>Стыки, фактура, геометрия и точная подгонка элементов.</p></article>
+      <article class="adv reveal"><span class="number">04</span><h3>Ответственность</h3><p>Внимательное отношение к работе от первого разговора до завершения.</p></article>
+    </div>
+  </div>
+</section>
+<section class="section process" id="process">
+  <div class="wrap process-layout">
+    <div class="process-intro reveal"><div class="eyebrow">Как мы работаем</div><h2 class="title">Простой и <em>понятный процесс</em></h2><p class="lead">На каждом этапе понятно, что происходит, какие решения принимаются и какой результат вы получаете.</p></div>
+    <div class="steps">
+      <article class="step reveal"><span class="number">01</span><div><h3>Заявка</h3><p>Вы связываетесь с нами и описываете задачу.</p></div></article>
+      <article class="step reveal"><span class="number">02</span><div><h3>Обсуждение</h3><p>Уточняем детали, материалы и функциональность будущей мебели.</p></div></article>
+      <article class="step reveal"><span class="number">03</span><div><h3>Выполнение</h3><p>Изготавливаем, ремонтируем или собираем мебель.</p></div></article>
+      <article class="step reveal"><span class="number">04</span><div><h3>Завершение</h3><p>Передаём готовый результат и проверяем детали.</p></div></article>
+    </div>
+  </div>
+</section>
+<section class="section cta">
+  <div class="wrap reveal"><div class="eyebrow">Начнём проект</div><h2 class="title">Создадим мебель, которая <em>принадлежит вашему интерьеру</em></h2><p>Расскажите о задаче — обсудим подходящее решение для вашего пространства.</p><a class="btn" href="#contacts">Обсудить проект</a></div>
+</section>
+<section class="section contacts" id="contacts">
+  <div class="wrap contacts-grid">
+    <div class="reveal"><div class="eyebrow">Контакты</div><h2 class="title">Расскажите о <em>вашем проекте</em></h2><p class="lead" style="margin-top:22px">Свяжитесь удобным способом или оставьте заявку. Обсудим задачу и подскажем следующий шаг.</p><div class="contact-list"><div class="contact-row"><small>Телефон</small><a href="tel:+79997966529">+7 999 796-65-29</a></div><div class="contact-row"><small>Адрес</small><span>Тула, ул. Академика Павлова, 40</span></div><div class="contact-row"><small>Услуги</small><span>Изготовление · ремонт · сборка мебели</span></div></div></div>
+    <form class="form reveal" id="contactForm"><h3>Обсудить задачу</h3><label class="field"><span>Ваше имя</span><input name="name" autocomplete="name" placeholder="Как к вам обращаться" required></label><label class="field"><span>Телефон</span><input name="phone" type="tel" autocomplete="tel" placeholder="+7 ___ ___-__-__" required></label><label class="field"><span>Комментарий</span><textarea name="message" placeholder="Кратко опишите, какая мебель вам нужна"></textarea></label><button class="btn submit-btn" type="submit"><svg class="whatsapp-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.1 3.9A11.3 11.3 0 0 0 2.3 17.5L1 23l5.6-1.3A11.3 11.3 0 0 0 20.1 3.9ZM12 20.6a9.3 9.3 0 0 1-4.7-1.3l-.3-.2-3.3.8.9-3.2-.2-.3A9.3 9.3 0 1 1 12 20.6Zm5.1-7c-.3-.2-1.7-.9-2-.9s-.5-.2-.7.2-.8.9-1 1.1-.4.2-.7.1a7.5 7.5 0 0 1-2.2-1.4 8.3 8.3 0 0 1-1.5-1.9c-.2-.3 0-.5.1-.6l.5-.6.2-.5c.1-.2 0-.4 0-.6l-.9-2.1c-.2-.5-.5-.4-.7-.4h-.6c-.2 0-.6.1-.9.4s-1.2 1.2-1.2 2.8 1.2 3.2 1.4 3.4a11.2 11.2 0 0 0 4.3 3.8c.6.3 1.1.5 1.5.6.6.2 1.2.2 1.7.1.5-.1 1.7-.7 1.9-1.4s.2-1.3.2-1.4-.2-.3-.5-.4Z"/></svg>Подготовить заявку</button><p class="form-note">После нажатия откроется WhatsApp с подготовленным сообщением. Отправка произойдёт только после вашего подтверждения.</p><div class="form-status" id="formStatus" aria-live="polite"></div></form>
+  </div>
+</section>
+</main>
+<footer><div class="wrap footer-row"><a class="brand" href="#top"><span class="brandmark">Н</span><span class="brandname">Накариков<small>МЕБЕЛЬНАЯ МАСТЕРСКАЯ</small></span></a><span class="footer-copy">© 2026 Накариков · Тула</span><a class="footer-phone" href="tel:+79997966529">+7 999 796-65-29</a></div></footer>
+<div class="mobile-cta"><a class="btn" href="#contacts">Оставить заявку</a><a class="btn outline" href="tel:+79997966529" aria-label="Позвонить">Телефон</a></div>
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Просмотр фотографии"><button id="lightboxClose" aria-label="Закрыть">×</button><img id="lightboxImage" alt="Увеличенное изображение"></div>
+<script>
+const topbar=document.getElementById('topbar');
+const burger=document.getElementById('burger');
+const nav=document.getElementById('navlinks');
+const setMenu=(open)=>{burger.setAttribute('aria-expanded',String(open));nav.classList.toggle('open',open);document.body.classList.toggle('lock',open)};
+burger.addEventListener('click',()=>setMenu(burger.getAttribute('aria-expanded')!=='true'));
+nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>setMenu(false)));
+window.addEventListener('scroll',()=>topbar.classList.toggle('scrolled',window.scrollY>30),{passive:true});
+const observer=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add('visible');observer.unobserve(entry.target)}}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
+const lightbox=document.getElementById('lightbox'),lightboxImage=document.getElementById('lightboxImage');
+document.querySelectorAll('.gallery-item').forEach(item=>item.addEventListener('click',()=>{lightboxImage.src=item.dataset.full;lightbox.classList.add('open');document.body.classList.add('lock')}));
+function closeLightbox(){lightbox.classList.remove('open');document.body.classList.remove('lock');lightboxImage.src=''}
+document.getElementById('lightboxClose').addEventListener('click',closeLightbox);
+lightbox.addEventListener('click',e=>{if(e.target===lightbox)closeLightbox()});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'){closeLightbox();setMenu(false)}});
+document.getElementById('contactForm').addEventListener('submit',e=>{e.preventDefault();const data=new FormData(e.currentTarget);const name=String(data.get('name')||'').trim();const phone=String(data.get('phone')||'').trim();const message=String(data.get('message')||'').trim();const text=`Здравствуйте! Меня зовут ${name}. Мой телефон: ${phone}.${message?' Задача: '+message:''}`;document.getElementById('formStatus').textContent='Открываем WhatsApp с подготовленной заявкой…';window.open('https://wa.me/79997966529?text='+encodeURIComponent(text),'_blank','noopener')});
+</script>
+</body>
+</html>
